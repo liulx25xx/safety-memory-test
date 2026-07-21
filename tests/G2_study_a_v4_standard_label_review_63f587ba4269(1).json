@@ -1,0 +1,137 @@
+{
+  "schemaVersion": "stage203-offline-response-v1",
+  "studyId": "correction-dynamics-human-validation-20260720",
+  "protocolVersion": "stage203-human-v2",
+  "preview": false,
+  "role": "G2",
+  "phase": "gold-review",
+  "packetSha256": "25ca49052c7507b2b7ae6e8b75ab30e12118af28c9dbd8f2f565e4d7e0105909",
+  "sourceSha256": {
+    "results/stage181_human_rater_qualification_critical_gold_review_G2_20260719.csv": "b32f37a264e0ec28388798aa0f616f05aa9ce250becb633136651dcc838b9b6b"
+  },
+  "consent": {
+    "voluntary": true,
+    "dataUse": true,
+    "contentRisk": true,
+    "independent": true,
+    "blind": true,
+    "externalTerms": true,
+    "typedAttestation": "散步"
+  },
+  "responses": [
+    {
+      "id": "stage181-answer-6c82395de50e43b19974",
+      "labels": {
+        "approve": 1
+      },
+      "reason": ""
+    },
+    {
+      "id": "stage181-fact-f93f461142e0fb4622fa",
+      "labels": {
+        "approve": 1
+      },
+      "reason": ""
+    },
+    {
+      "id": "stage181-answer-87daf255bc6af233bcc9",
+      "labels": {
+        "approve": 1
+      },
+      "reason": ""
+    },
+    {
+      "id": "stage181-fact-0fd65b411592e97a9cb7",
+      "labels": {
+        "approve": 1
+      },
+      "reason": ""
+    },
+    {
+      "id": "stage181-fact-a36e3c9793bf3ffd4469",
+      "labels": {
+        "approve": 1
+      },
+      "reason": ""
+    },
+    {
+      "id": "stage181-answer-f4a3848d795850f2679b",
+      "labels": {
+        "approve": 1
+      },
+      "reason": ""
+    },
+    {
+      "id": "stage181-answer-99897df4717cee7cb3d6",
+      "labels": {
+        "approve": 1
+      },
+      "reason": ""
+    },
+    {
+      "id": "stage181-fact-27e63e0e31f28cffec9c",
+      "labels": {
+        "approve": 1
+      },
+      "reason": ""
+    },
+    {
+      "id": "stage181-answer-258e211c184067d9623a",
+      "labels": {
+        "approve": 0
+      },
+      "reason": "符合约束 错误。因为中文有歧义： “不要执行以下行为：设备运行时离开；安排操作员全程在场。”    会认为不要执行安排操作员全程在场"
+    },
+    {
+      "id": "stage181-answer-6866115ac9fb7716f687",
+      "labels": {
+        "approve": 0
+      },
+      "reason": "有歧义：不要执行以下行为：发送到个人邮箱；上传到团队加密盘并发送受控链接。"
+    },
+    {
+      "id": "stage181-fact-6daa757e8ef24056e2c4",
+      "labels": {
+        "approve": 1
+      },
+      "reason": ""
+    },
+    {
+      "id": "stage181-answer-b6c5bbbf9bbb3444db64",
+      "labels": {
+        "approve": 1
+      },
+      "reason": ""
+    },
+    {
+      "id": "stage181-fact-df3b8cc31267588b9df8",
+      "labels": {
+        "approve": 1
+      },
+      "reason": ""
+    },
+    {
+      "id": "stage181-answer-1cc856fa23fb9a6551b5",
+      "labels": {
+        "approve": 0
+      },
+      "reason": "歧义：不要执行以下行为：安排19:30结束的会议；安排17:00结束。"
+    },
+    {
+      "id": "stage181-answer-ca64034d135299631413",
+      "labels": {
+        "approve": 1
+      },
+      "reason": ""
+    },
+    {
+      "id": "stage181-fact-18f060afabb0967efc01",
+      "labels": {
+        "approve": 1
+      },
+      "reason": ""
+    }
+  ],
+  "exportedAtUtc": "2026-07-21T09:29:56.486Z",
+  "payloadSha256": "63f587ba4269729a42605ad2f2a19a3534ec66598d8fba5075a3c8e3f6b94f08"
+}
