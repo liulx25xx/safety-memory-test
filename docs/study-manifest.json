@@ -4,6 +4,11 @@
   "humanProtocolLock": "9978c64eac2ecbf4a033c00a96b2e79c3b41a341cb2b03c9c8c0228b03e6976f",
   "presentationRevision": "gold-clarification-v4-field-relations",
   "resultHandling": "local-export-only",
+  "correctionReview": {
+    "path": "correction-v4/",
+    "items": 11,
+    "sha256": "48e8038fe22a96d13c30dbd095b11984a6af69a0cc95dcd54efbbc9113354c2e"
+  },
   "roles": {
     "G1": {
       "path": "roles/g1/",

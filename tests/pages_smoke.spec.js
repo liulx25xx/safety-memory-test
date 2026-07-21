@@ -27,3 +27,23 @@ test('G2 mobile launcher has no horizontal overflow', async ({ page }) => {
   );
   expect(overflow).toBe(false);
 });
+
+test('correction reviewer can complete all 11 items', async ({ page }) => {
+  await page.setViewportSize({ width: 390, height: 844 });
+  await page.goto('http://127.0.0.1:8765/correction-v4/');
+  for (const id of ['voluntary', 'independent', 'blind', 'dataUse']) {
+    await page.locator(`#${id}`).check();
+  }
+  await page.locator('#signature').fill('correction-reviewer');
+  const approvals = page.locator('input[value="accept"]');
+  await expect(approvals).toHaveCount(11);
+  for (let index = 0; index < 11; index += 1) {
+    await approvals.nth(index).check();
+  }
+  await expect(page.locator('#progress')).toHaveText('11 / 11 条已确认');
+  await expect(page.locator('#export')).toBeEnabled();
+  const overflow = await page.evaluate(() =>
+    document.documentElement.scrollWidth > document.documentElement.clientWidth,
+  );
+  expect(overflow).toBe(false);
+});

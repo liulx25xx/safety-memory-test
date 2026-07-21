@@ -29,6 +29,15 @@ def main() -> None:
         MANIFEST["presentationRevision"] == "gold-clarification-v4-field-relations",
         "unexpected presentation revision",
     )
+    correction = MANIFEST["correctionReview"]
+    correction_page = DOCS / correction["path"] / "index.html"
+    require(correction_page.is_file(), "correction review page missing")
+    require(sha256(correction_page) == correction["sha256"], "correction review hash mismatch")
+    correction_text = correction_page.read_text(encoding="utf-8")
+    require(correction["items"] == 11, "correction review item count mismatch")
+    require(correction_text.count('"study":"A"') == 3, "correction Study A count mismatch")
+    require(correction_text.count('"study":"B"') == 8, "correction Study B count mismatch")
+    require("GOLD_CORRECTION_V4_" in correction_text, "correction export missing")
 
     frozen_files = 0
     for role, spec in MANIFEST["roles"].items():

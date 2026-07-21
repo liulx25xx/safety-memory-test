@@ -10,6 +10,9 @@ Stage206。G1 和 G2 都必须重新从当前页面完成，并返回文件名�
 - G1：`https://liulx25xx.github.io/safety-memory-test/roles/g1/`
 - G2：`https://liulx25xx.github.io/safety-memory-test/roles/g2/`
 
+11 条 gold 修订确认：
+`https://liulx25xx.github.io/safety-memory-test/correction-v4/`
+
 分别把对应链接私下发给两位审核者。不要让两人互换链接或讨论答案，也不要把 GitHub
 仓库编辑权限给审核者。
 
