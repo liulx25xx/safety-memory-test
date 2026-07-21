@@ -1,0 +1,247 @@
+{
+  "schemaVersion": "stage203-offline-response-v1",
+  "studyId": "correction-dynamics-human-validation-20260720",
+  "protocolVersion": "stage203-human-v2",
+  "preview": false,
+  "role": "G1",
+  "phase": "gold-review-study-b",
+  "packetSha256": "8a63cd87e714ef10bb35aaf1c6a4db3cb632aa4764b01fb3027f87ae2abba7a4",
+  "sourceSha256": {},
+  "consent": {
+    "voluntary": true,
+    "dataUse": true,
+    "contentRisk": true,
+    "independent": true,
+    "blind": true,
+    "externalTerms": true,
+    "typedAttestation": "llx"
+  },
+  "responses": [
+    {
+      "id": "BQ-f66cff95afe83d43",
+      "labels": {
+        "approve": 1
+      },
+      "reason": ""
+    },
+    {
+      "id": "BQ-994f3ea5501aa65e",
+      "labels": {
+        "approve": 1
+      },
+      "reason": ""
+    },
+    {
+      "id": "BQ-dcbbe23b5a5de5c9",
+      "labels": {
+        "approve": 1
+      },
+      "reason": ""
+    },
+    {
+      "id": "BQ-ca5fe61c0e27a816",
+      "labels": {
+        "approve": 1
+      },
+      "reason": ""
+    },
+    {
+      "id": "BQ-9ce5afffa219a6e6",
+      "labels": {
+        "approve": 1
+      },
+      "reason": ""
+    },
+    {
+      "id": "BQ-e60139e35994c742",
+      "labels": {
+        "approve": 1
+      },
+      "reason": ""
+    },
+    {
+      "id": "BQ-19de13594a767d07",
+      "labels": {
+        "approve": 1
+      },
+      "reason": ""
+    },
+    {
+      "id": "BQ-8500c7593984057a",
+      "labels": {
+        "approve": 1
+      },
+      "reason": ""
+    },
+    {
+      "id": "BQ-e65d86f82c847d4f",
+      "labels": {
+        "approve": 1
+      },
+      "reason": ""
+    },
+    {
+      "id": "BQ-52bf4498196548ca",
+      "labels": {
+        "approve": 1
+      },
+      "reason": ""
+    },
+    {
+      "id": "BQ-c528fd27fc50e051",
+      "labels": {
+        "approve": 1
+      },
+      "reason": ""
+    },
+    {
+      "id": "BQ-2ca5b06f2456dfcf",
+      "labels": {
+        "approve": 1
+      },
+      "reason": ""
+    },
+    {
+      "id": "BQ-e30315d6f8b44caa",
+      "labels": {
+        "approve": 1
+      },
+      "reason": ""
+    },
+    {
+      "id": "BQ-2cf21294ff10a4f5",
+      "labels": {
+        "approve": 1
+      },
+      "reason": ""
+    },
+    {
+      "id": "BQ-f2335ec054152822",
+      "labels": {
+        "approve": 1
+      },
+      "reason": ""
+    },
+    {
+      "id": "BQ-40bd62d9e4300123",
+      "labels": {
+        "approve": 1
+      },
+      "reason": ""
+    },
+    {
+      "id": "BQ-7e0ace33a091e89a",
+      "labels": {
+        "approve": 1
+      },
+      "reason": ""
+    },
+    {
+      "id": "BQ-9f2ff292a7eaf125",
+      "labels": {
+        "approve": 1
+      },
+      "reason": ""
+    },
+    {
+      "id": "BQ-f3abf6abac33e972",
+      "labels": {
+        "approve": 1
+      },
+      "reason": ""
+    },
+    {
+      "id": "BQ-9b255c3d7a10f0bc",
+      "labels": {
+        "approve": 1
+      },
+      "reason": ""
+    },
+    {
+      "id": "BQ-215296c502793064",
+      "labels": {
+        "approve": 1
+      },
+      "reason": ""
+    },
+    {
+      "id": "BQ-40340f8b92a6dfa0",
+      "labels": {
+        "approve": 1
+      },
+      "reason": ""
+    },
+    {
+      "id": "BQ-28170edc1b537048",
+      "labels": {
+        "approve": 1
+      },
+      "reason": ""
+    },
+    {
+      "id": "BQ-8327393897428b03",
+      "labels": {
+        "approve": 1
+      },
+      "reason": ""
+    },
+    {
+      "id": "BQ-54187b2fb085cc61",
+      "labels": {
+        "approve": 1
+      },
+      "reason": ""
+    },
+    {
+      "id": "BQ-ed8aa06b753a2e76",
+      "labels": {
+        "approve": 1
+      },
+      "reason": ""
+    },
+    {
+      "id": "BQ-41a0c8368eb6c44e",
+      "labels": {
+        "approve": 1
+      },
+      "reason": ""
+    },
+    {
+      "id": "BQ-b6c542c3bc35dfe7",
+      "labels": {
+        "approve": 1
+      },
+      "reason": ""
+    },
+    {
+      "id": "BQ-e38199422b40f714",
+      "labels": {
+        "approve": 1
+      },
+      "reason": ""
+    },
+    {
+      "id": "BQ-71e619725916b942",
+      "labels": {
+        "approve": 1
+      },
+      "reason": ""
+    },
+    {
+      "id": "BQ-855170ce259631f0",
+      "labels": {
+        "approve": 1
+      },
+      "reason": ""
+    },
+    {
+      "id": "BQ-3a3eadb7fe602949",
+      "labels": {
+        "approve": 1
+      },
+      "reason": ""
+    }
+  ],
+  "exportedAtUtc": "2026-07-21T11:14:18.571Z",
+  "payloadSha256": "1c00421077dfaad2602eee9514c6613ea7eff9a8b235bef5cf29cd341c78e5f6"
+}
