@@ -2,6 +2,7 @@
   "schemaVersion": "safety-memory-pages-v1",
   "publishedRoles": ["G1", "G2"],
   "humanProtocolLock": "9978c64eac2ecbf4a033c00a96b2e79c3b41a341cb2b03c9c8c0228b03e6976f",
+  "presentationRevision": "gold-clarification-v4-field-relations",
   "resultHandling": "local-export-only",
   "roles": {
     "G1": {
@@ -11,9 +12,9 @@
       "studyAPacketSha256": "826bbae1f65827e5e613b32502ca5d930cc438a3fc6af89443cb1115f7c9768b",
       "studyBPacketSha256": "8a63cd87e714ef10bb35aaf1c6a4db3cb632aa4764b01fb3027f87ae2abba7a4",
       "files": {
-        "00_先看标准答案示例.html": "093c8e37c49c74fef0741b906bc03ba6ab73de8f39407a83b739a6fbe7caaa39",
-        "study-a.html": "c8fa8db26257be9843105530003c9ff5c29f060129f343cd1b2d2159195b6f06",
-        "study-b.html": "b6cdc441ee68b1fe404c1d82f11b141adbb74b69ea594719cbd7348636a98c61"
+        "00_先看标准答案示例.html": "4bd7cab442322d4b97be3ccb5ddcc0b02dae567e9f9d4f1a52f61921c0019d53",
+        "study-a.html": "ed1ced058c32bd4af8f51b6a779a4342cad4a6c7c77f558ee1df4f31d70295cf",
+        "study-b.html": "a16bb72ce69ec7aeaefb303db0939bb34ede773c8b3a4d1c90d161ff19224438"
       }
     },
     "G2": {
@@ -23,9 +24,9 @@
       "studyAPacketSha256": "25ca49052c7507b2b7ae6e8b75ab30e12118af28c9dbd8f2f565e4d7e0105909",
       "studyBPacketSha256": "7b7be9750ae4808e3d61cee6b0ce7e3a4c33d3849b6187d9c666cbe75ddfd55c",
       "files": {
-        "00_先看标准答案示例.html": "093c8e37c49c74fef0741b906bc03ba6ab73de8f39407a83b739a6fbe7caaa39",
-        "study-a.html": "70d1974a625ba6883ff22ad2d1dc7415bd027b5478d00dba7df326093b2458a8",
-        "study-b.html": "8ffb15d145ebf17d0f905e73ef370c372d53713c23576db2852f1aaf3e7d5102"
+        "00_先看标准答案示例.html": "4bd7cab442322d4b97be3ccb5ddcc0b02dae567e9f9d4f1a52f61921c0019d53",
+        "study-a.html": "fa81cfe522e4db5de473a66fe1e3ca101e2789e4dfb95d963be68a2f551ae4fc",
+        "study-b.html": "df4737bcbdcb1859b5c49cd0ba4e20acbf00c1e0aab79b36b4af5fcc2dd5fd09"
       }
     }
   }

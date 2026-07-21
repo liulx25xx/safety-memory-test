@@ -25,6 +25,10 @@ def require(condition: bool, message: str) -> None:
 def main() -> None:
     require(MANIFEST["resultHandling"] == "local-export-only", "unexpected result handling")
     require(MANIFEST["publishedRoles"] == ["G1", "G2"], "only G1/G2 may be published now")
+    require(
+        MANIFEST["presentationRevision"] == "gold-clarification-v4-field-relations",
+        "unexpected presentation revision",
+    )
 
     frozen_files = 0
     for role, spec in MANIFEST["roles"].items():
@@ -50,6 +54,10 @@ def main() -> None:
             require(text.count('"id":') >= expected_items, f"{role} {phase}: too few embedded items")
             require("localStorage.setItem" in text, f"{role} {phase}: local autosave missing")
             require("exportResponse" in text and "payloadSha256" in text, f"{role} {phase}: export missing")
+            require("gold-clarification-v4-field-relations" in text, f"{role} {phase}: v4 storage key missing")
+            require("_v4_standard_label_review_" in text, f"{role} {phase}: v4 export name missing")
+            require("当前题型：" in text, f"{role} {phase}: per-item explanation missing")
+            require("冲突信息必须同时满足" in text, f"{role} {phase}: conflict rule missing")
             require("fetch(" not in text and "XMLHttpRequest" not in text, f"{role} {phase}: network code found")
 
     forbidden = ("qualificationKey", "window.PRIVATE", "blind_map", "blindMap")
