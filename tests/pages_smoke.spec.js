@@ -47,3 +47,20 @@ test('correction reviewer can complete all 11 items', async ({ page }) => {
   );
   expect(overflow).toBe(false);
 });
+
+test('qualification pages bind the requested role', async ({ page }) => {
+  await page.setViewportSize({ width: 390, height: 844 });
+  for (const [role, phase] of [
+    ['A1', 'qualification-answer'],
+    ['F1', 'qualification-fact'],
+    ['R1', 'qualification-study-b'],
+  ]) {
+    await page.goto(`http://127.0.0.1:8765/qualification/${role.toLowerCase()}/`);
+    await expect(page.locator('#role')).toContainText(role);
+    await expect(page.locator('#role')).toContainText(phase);
+    const overflow = await page.evaluate(() =>
+      document.documentElement.scrollWidth > document.documentElement.clientWidth,
+    );
+    expect(overflow).toBe(false);
+  }
+});

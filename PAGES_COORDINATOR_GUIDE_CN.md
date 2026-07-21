@@ -13,6 +13,13 @@ Stage206。G1 和 G2 都必须重新从当前页面完成，并返回文件名�
 11 条 gold 修订确认：
 `https://liulx25xx.github.io/safety-memory-test/correction-v4/`
 
+资格阶段页面使用同一规则：
+`https://liulx25xx.github.io/safety-memory-test/qualification/<角色小写>/`
+
+例如 A1 使用 `/qualification/a1/`，F3 使用 `/qualification/f3/`，R7 使用
+`/qualification/r7/`。只向每位参与者发送其对应角色链接，不要发送角色清单页面或
+其他角色页面。
+
 分别把对应链接私下发给两位审核者。不要让两人互换链接或讨论答案，也不要把 GitHub
 仓库编辑权限给审核者。
 

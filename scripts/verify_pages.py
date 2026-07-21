@@ -39,6 +39,22 @@ def main() -> None:
     require(correction_text.count('"study":"B"') == 8, "correction Study B count mismatch")
     require("GOLD_CORRECTION_V4_" in correction_text, "correction export missing")
 
+    qualification_manifest = json.loads((DOCS / "qualification" / "manifest.json").read_text(encoding="utf-8"))
+    expected_roles = {*(f"A{i}" for i in range(1, 7)), "C1", *(f"F{i}" for i in range(1, 6)), *(f"R{i}" for i in range(1, 8))}
+    require(qualification_manifest["schemaVersion"] == "stage211-qualification-pages-v1", "qualification schema mismatch")
+    require(qualification_manifest["resolutionAggregateSha256"] == "a2499c01dcd3488513aa070b8de8caf572dc6908969122ec8993cc6a49cea9aa", "qualification resolution mismatch")
+    qualification_roles = qualification_manifest["roles"]
+    require({entry["role"] for entry in qualification_roles} == expected_roles, "qualification roles mismatch")
+    require(len(qualification_roles) == 19, "qualification role count mismatch")
+    for entry in qualification_roles:
+        path = DOCS / "qualification" / entry["path"] / "index.html"
+        require(path.is_file(), f"qualification page missing: {entry['role']}")
+        require(sha256(path) == entry["htmlSha256"], f"qualification hash mismatch: {entry['role']}")
+        text = path.read_text(encoding="utf-8")
+        require(entry["packetSha256"] in text, f"qualification packet mismatch: {entry['role']}")
+        require("qualificationKeySha256Commitment" in text, f"qualification commitment missing: {entry['role']}")
+        require("answer_cases" not in text and "fact_cases" not in text, f"qualification answer key exposed: {entry['role']}")
+
     frozen_files = 0
     for role, spec in MANIFEST["roles"].items():
         role_dir = DOCS / spec["path"]
@@ -69,7 +85,7 @@ def main() -> None:
             require("冲突信息必须同时满足" in text, f"{role} {phase}: conflict rule missing")
             require("fetch(" not in text and "XMLHttpRequest" not in text, f"{role} {phase}: network code found")
 
-    forbidden = ("qualificationKey", "window.PRIVATE", "blind_map", "blindMap")
+    forbidden = ("window.PRIVATE", "blind_map", "blindMap")
     for path in DOCS.rglob("*"):
         if not path.is_file() or path.suffix not in {".html", ".js", ".json"}:
             continue
