@@ -1,0 +1,34 @@
+# GitHub Pages 人工审核分发说明
+
+当前只发布已经通过协议授权的 G1/G2 gold review。不要提前发布 A/F/R 资格或正式标注页面。
+
+## 分发链接
+
+- G1：`https://liulx25xx.github.io/safety-memory-test/roles/g1/`
+- G2：`https://liulx25xx.github.io/safety-memory-test/roles/g2/`
+
+分别把对应链接私下发给两位审核者。不要让两人互换链接或讨论答案，也不要把 GitHub
+仓库编辑权限给审核者。
+
+## 审核者需要做什么
+
+每位审核者在自己的入口依次打开示例、Study A 和 Study B。网页会把进度保存在当前
+浏览器的 localStorage 中，完成后分别导出两个 JSON 文件。网页不会将结果上传 GitHub。
+
+协调者最终应收到四个原始文件：G1 两个、G2 两个。不要修改内容、重命名覆盖或提交到
+公开仓库；按现有 Stage206 流程验证并释放下一阶段。
+
+## 首次启用 Pages
+
+代码推送后查看仓库的 `Actions` 页面，等待 `Deploy participant study pages` 成功。如果
+工作流提示 Pages 尚未启用，在仓库 `Settings -> Pages -> Build and deployment` 中把
+Source 设为 `GitHub Actions`，然后重新运行工作流。
+
+## 本地校验
+
+```bash
+python3 scripts/verify_pages.py
+```
+
+该校验会检查冻结页面 SHA-256、角色与 packet hash、本地保存和导出逻辑，并阻止答案
+key、协调者私有数据或参与者结果进入 `docs/`。

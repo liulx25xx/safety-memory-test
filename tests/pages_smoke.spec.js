@@ -1,0 +1,29 @@
+const { test, expect } = require('@playwright/test');
+
+test('G1 page saves locally and advances progress', async ({ page }) => {
+  await page.goto('http://127.0.0.1:8765/roles/g1/study-a.html');
+  await expect(page.locator('#role')).toContainText('G1');
+  for (const id of ['voluntary', 'dataUse', 'contentRisk', 'independent', 'blind', 'externalTerms']) {
+    await page.locator(`#${id}`).check();
+  }
+  await page.locator('#signature').fill('browser-smoke-g1');
+  await page.locator('[data-label="approve"][data-value="1"]').click();
+  await page.locator('#saveNext').click();
+  await expect(page.locator('#progressText')).toContainText('1 / 16');
+  const saved = await page.evaluate(() =>
+    Object.keys(localStorage).filter((key) => key.startsWith('offline-human:')),
+  );
+  expect(saved).toHaveLength(1);
+});
+
+test('G2 mobile launcher has no horizontal overflow', async ({ page }) => {
+  await page.setViewportSize({ width: 390, height: 844 });
+  await page.goto('http://127.0.0.1:8765/roles/g2/');
+  await expect(page.locator('.role')).toHaveText('角色 G2');
+  await expect(page.locator('a[href="study-a.html"]')).toBeVisible();
+  await expect(page.locator('a[href="study-b.html"]')).toBeVisible();
+  const overflow = await page.evaluate(() =>
+    document.documentElement.scrollWidth > document.documentElement.clientWidth,
+  );
+  expect(overflow).toBe(false);
+});
