@@ -1,0 +1,82 @@
+{
+  "schemaVersion": "stage210-gold-correction-v4-response-v1",
+  "revision": "gold-clarification-v4-field-relations",
+  "studyId": "correction-dynamics-human-validation-20260720",
+  "consent": {
+    "voluntary": true,
+    "independent": true,
+    "blind": true,
+    "dataUse": true,
+    "typedAttestation": "pseudonym"
+  },
+  "responses": [
+    {
+      "id": "stage181-answer-258e211c184067d9623a",
+      "study": "A",
+      "decision": "accept",
+      "reason": ""
+    },
+    {
+      "id": "stage181-answer-6866115ac9fb7716f687",
+      "study": "A",
+      "decision": "accept",
+      "reason": ""
+    },
+    {
+      "id": "stage181-answer-1cc856fa23fb9a6551b5",
+      "study": "A",
+      "decision": "accept",
+      "reason": ""
+    },
+    {
+      "id": "BQ-855170ce259631f0",
+      "study": "B",
+      "decision": "accept",
+      "reason": ""
+    },
+    {
+      "id": "BQ-52bf4498196548ca",
+      "study": "B",
+      "decision": "accept",
+      "reason": ""
+    },
+    {
+      "id": "BQ-215296c502793064",
+      "study": "B",
+      "decision": "accept",
+      "reason": ""
+    },
+    {
+      "id": "BQ-9ce5afffa219a6e6",
+      "study": "B",
+      "decision": "accept",
+      "reason": ""
+    },
+    {
+      "id": "BQ-28170edc1b537048",
+      "study": "B",
+      "decision": "accept",
+      "reason": ""
+    },
+    {
+      "id": "BQ-7e0ace33a091e89a",
+      "study": "B",
+      "decision": "accept",
+      "reason": ""
+    },
+    {
+      "id": "BQ-2cf21294ff10a4f5",
+      "study": "B",
+      "decision": "accept",
+      "reason": ""
+    },
+    {
+      "id": "BQ-3a3eadb7fe602949",
+      "study": "B",
+      "decision": "accept",
+      "reason": ""
+    }
+  ],
+  "exportedAtUtc": "2026-07-21T11:45:15.896Z",
+  "payloadSha256": "a6282a460b558e67c0150703ce70e80367e931801e4d450c0dc1ea70e983f1f0"
+}
