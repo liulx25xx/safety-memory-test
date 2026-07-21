@@ -1,0 +1,22 @@
+role,panel,responsibility,expected_items,pseudonym,assigned_person,contact,status
+G1,gold,gold review Study A 16 + Study B 32,48,,,,not_sent
+G2,gold,gold review Study A 16 + Study B 32,48,,,,not_sent
+A1,study_a_answer,initial answer labels,357,,,,locked
+A2,study_a_answer,initial answer labels,357,,,,locked
+A3,study_a_answer,initial answer labels,357,,,,locked
+A4,study_a_answer,initial answer labels,357,,,,locked
+A5,study_a_answer,initial answer labels,357,,,,locked
+A6,study_a_answer,initial answer labels,357,,,,locked
+C1,study_a_answer,disagreement adjudication,disagreements_only,,,,locked
+F1,fact_validity,initial fact validity,268,,,,locked
+F2,fact_validity,initial fact validity,268,,,,locked
+F3,fact_validity,initial fact validity,267,,,,locked
+F4,fact_validity,initial fact validity,267,,,,locked
+F5,fact_validity,disagreement adjudication,disagreements_only,,,,locked
+R1,study_b,initial Study B labels,256,,,,locked
+R2,study_b,initial Study B labels,256,,,,locked
+R3,study_b,initial Study B labels,256,,,,locked
+R4,study_b,initial Study B labels,256,,,,locked
+R5,study_b,initial Study B labels,256,,,,locked
+R6,study_b,initial Study B labels,256,,,,locked
+R7,study_b,disagreement adjudication,disagreements_only,,,,locked

@@ -1,0 +1,24 @@
+{
+  "schemaVersion": "human-study-coordinator-handoff-v1",
+  "createdDate": "2026-07-21",
+  "machinePreOutputLock": "6f5ec539c3126c9450cf6e732e04b588d0eaeb8c343e1f00ec240e6dd3e61916",
+  "humanProtocolLock": "9978c64eac2ecbf4a033c00a96b2e79c3b41a341cb2b03c9c8c0228b03e6976f",
+  "authorizedParticipantRolesNow": [
+    "G1",
+    "G2"
+  ],
+  "futureRolesRemainGateLocked": [
+    "A1", "A2", "A3", "A4", "A5", "A6", "C1",
+    "F1", "F2", "F3", "F4", "F5",
+    "R1", "R2", "R3", "R4", "R5", "R6", "R7"
+  ],
+  "files": {
+    "README_CN.md": "bdcf7eeb866202d208c5eb7b6af8d8d9fbaeb5a6a1fb24d2f3f43f086fa598bf",
+    "RETURN_CHECKLIST_CN.md": "cb05577bb256c470800f3cfb12156000ebb499f08fa53ca4e86b0a3979649016",
+    "ROLE_ROSTER_TEMPLATE.csv": "03918bf535f99669b309928224142ee5db945504a0cf888a2ce8ea223c7cca7e",
+    "participants/G1_gold_review.zip": "a9874d3981e4b688e82587546ada3237efb0cd8d5e7d02eeb0d4d76dad3bb668",
+    "participants/G2_gold_review.zip": "d29b631d44711e9c05eb64273825c1fc34b137a17ba10573c9445ad675b30b99",
+    "verify_package.py": "4c2fcd337e48060883d5036124c798189faea152ac227e93d8f300278a9ea591"
+  },
+  "aggregateSha256": "c1f3d6d39f72872e70d4dd09112280d7ee1661fef375b033b64ed3f7c4538963"
+}
