@@ -2,6 +2,10 @@
 
 本仓库只存放需要外部执行或协调的实验交接材料。
 
+## 论文摘要
+
+- AAAI-27 标题与摘要：[ABSTRACT.md](ABSTRACT.md)
+
 ## Claude 实验
 
 - `claude_generalization_handoff_20260721.zip`
