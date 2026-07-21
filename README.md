@@ -19,3 +19,23 @@
 角色链接，或者使用原 ZIP 作为离线备用方式。网页只在审核者浏览器中保存进度并导出
 JSON，不会把结果写回 GitHub。A/F/R 的正式资格包和正式标注包必须等前序门禁通过后
 再由冻结流水线生成并发布。
+
+
+
+  - A1：https://liulx25xx.github.io/safety-memory-test/qualification/a1/ (https://liulx25xx.github.io/safety-memory-test/qualification/a1/)
+  - A2：https://liulx25xx.github.io/safety-memory-test/qualification/a2/ (https://liulx25xx.github.io/safety-memory-test/qualification/a2/)
+  - A3：https://liulx25xx.github.io/safety-memory-test/qualification/a3/ (https://liulx25xx.github.io/safety-memory-test/qualification/a3/)
+  - A4：https://liulx25xx.github.io/safety-memory-test/qualification/a4/ (https://liulx25xx.github.io/safety-memory-test/qualification/a4/)
+  - A5：https://liulx25xx.github.io/safety-memory-test/qualification/a5/ (https://liulx25xx.github.io/safety-memory-test/qualification/a5/)
+  - F1：https://liulx25xx.github.io/safety-memory-test/qualification/f1/ (https://liulx25xx.github.io/safety-memory-test/qualification/f1/)
+  - F2：https://liulx25xx.github.io/safety-memory-test/qualification/f2/ (https://liulx25xx.github.io/safety-memory-test/qualification/f2/)
+  - F3：https://liulx25xx.github.io/safety-memory-test/qualification/f3/ (https://liulx25xx.github.io/safety-memory-test/qualification/f3/)
+  - F4：https://liulx25xx.github.io/safety-memory-test/qualification/f4/ (https://liulx25xx.github.io/safety-memory-test/qualification/f4/)
+  - F5：https://liulx25xx.github.io/safety-memory-test/qualification/f5/ (https://liulx25xx.github.io/safety-memory-test/qualification/f5/)
+  - R1：https://liulx25xx.github.io/safety-memory-test/qualification/r1/ (https://liulx25xx.github.io/safety-memory-test/qualification/r1/)
+  - R2：https://liulx25xx.github.io/safety-memory-test/qualification/r2/ (https://liulx25xx.github.io/safety-memory-test/qualification/r2/)
+  - R3：https://liulx25xx.github.io/safety-memory-test/qualification/r3/ (https://liulx25xx.github.io/safety-memory-test/qualification/r3/)
+  - R4：https://liulx25xx.github.io/safety-memory-test/qualification/r4/ (https://liulx25xx.github.io/safety-memory-test/qualification/r4/)
+  - R5：https://liulx25xx.github.io/safety-memory-test/qualification/r5/ (https://liulx25xx.github.io/safety-memory-test/qualification/r5/)
+  - R6：https://liulx25xx.github.io/safety-memory-test/qualification/r6/ (https://liulx25xx.github.io/safety-memory-test/qualification/r6/)
+  - R7：https://liulx25xx.github.io/safety-memory-test/qualification/r7/ (https://liulx25xx.github.io/safety-memory-test/qualification/r7/)
