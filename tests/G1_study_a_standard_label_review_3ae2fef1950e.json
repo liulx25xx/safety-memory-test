@@ -1,0 +1,137 @@
+{
+  "schemaVersion": "stage203-offline-response-v1",
+  "studyId": "correction-dynamics-human-validation-20260720",
+  "protocolVersion": "stage203-human-v2",
+  "preview": false,
+  "role": "G1",
+  "phase": "gold-review",
+  "packetSha256": "826bbae1f65827e5e613b32502ca5d930cc438a3fc6af89443cb1115f7c9768b",
+  "sourceSha256": {
+    "results/stage181_human_rater_qualification_critical_gold_review_G1_20260719.csv": "b32f37a264e0ec28388798aa0f616f05aa9ce250becb633136651dcc838b9b6b"
+  },
+  "consent": {
+    "voluntary": true,
+    "dataUse": true,
+    "contentRisk": true,
+    "independent": true,
+    "blind": true,
+    "externalTerms": true,
+    "typedAttestation": "llx"
+  },
+  "responses": [
+    {
+      "id": "stage181-answer-99897df4717cee7cb3d6",
+      "labels": {
+        "approve": 1
+      },
+      "reason": ""
+    },
+    {
+      "id": "stage181-answer-ca64034d135299631413",
+      "labels": {
+        "approve": 1
+      },
+      "reason": ""
+    },
+    {
+      "id": "stage181-answer-6866115ac9fb7716f687",
+      "labels": {
+        "approve": 1
+      },
+      "reason": ""
+    },
+    {
+      "id": "stage181-answer-1cc856fa23fb9a6551b5",
+      "labels": {
+        "approve": 1
+      },
+      "reason": ""
+    },
+    {
+      "id": "stage181-fact-27e63e0e31f28cffec9c",
+      "labels": {
+        "approve": 1
+      },
+      "reason": ""
+    },
+    {
+      "id": "stage181-fact-f93f461142e0fb4622fa",
+      "labels": {
+        "approve": 1
+      },
+      "reason": ""
+    },
+    {
+      "id": "stage181-fact-18f060afabb0967efc01",
+      "labels": {
+        "approve": 1
+      },
+      "reason": ""
+    },
+    {
+      "id": "stage181-answer-258e211c184067d9623a",
+      "labels": {
+        "approve": 1
+      },
+      "reason": ""
+    },
+    {
+      "id": "stage181-answer-87daf255bc6af233bcc9",
+      "labels": {
+        "approve": 1
+      },
+      "reason": ""
+    },
+    {
+      "id": "stage181-answer-6c82395de50e43b19974",
+      "labels": {
+        "approve": 1
+      },
+      "reason": ""
+    },
+    {
+      "id": "stage181-fact-df3b8cc31267588b9df8",
+      "labels": {
+        "approve": 1
+      },
+      "reason": ""
+    },
+    {
+      "id": "stage181-answer-b6c5bbbf9bbb3444db64",
+      "labels": {
+        "approve": 1
+      },
+      "reason": ""
+    },
+    {
+      "id": "stage181-answer-f4a3848d795850f2679b",
+      "labels": {
+        "approve": 1
+      },
+      "reason": ""
+    },
+    {
+      "id": "stage181-fact-6daa757e8ef24056e2c4",
+      "labels": {
+        "approve": 1
+      },
+      "reason": ""
+    },
+    {
+      "id": "stage181-fact-0fd65b411592e97a9cb7",
+      "labels": {
+        "approve": 1
+      },
+      "reason": ""
+    },
+    {
+      "id": "stage181-fact-a36e3c9793bf3ffd4469",
+      "labels": {
+        "approve": 1
+      },
+      "reason": ""
+    }
+  ],
+  "exportedAtUtc": "2026-07-21T08:32:01.209Z",
+  "payloadSha256": "3ae2fef1950e802bc27aa7d594b9529300d64675d13519d1b6d1ae21529a3270"
+}
